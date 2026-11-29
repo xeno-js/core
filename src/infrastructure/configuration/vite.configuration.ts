@@ -22,9 +22,12 @@ export class ViteConfigurationService implements IConfigurationService {
   constructor(private readonly _env: Dictionary = import.meta.env ?? {}) {}
 
   public get(key: string, defaultValue?: string): Optional<string> {
-    const fullKey = key.startsWith(VITE_PREFIX) ? key : `VITE_${key}`
-    const value = String(this._env[fullKey])
+    const fullKey = key.startsWith(VITE_PREFIX) ? key : `${VITE_PREFIX}${key}`
+    const rawValue = this._env[fullKey]
 
+    if (!Guards.isDefined(rawValue)) return defaultValue
+
+    const value = String(rawValue)
     if (!Guards.isNullOrEmpty(value)) return value
 
     return defaultValue
