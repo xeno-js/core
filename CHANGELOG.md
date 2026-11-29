@@ -1,3 +1,10 @@
+## [5.1.1](https://github.com/xeno-js/xeno-js/compare/v5.1.0...v5.1.1) (2026-11-29)
+
+### Bug Fixes
+
+- resolved casting undefined to string
+  ([7085036](https://github.com/xeno-js/xeno-js/commit/708503695ad8c244de6b58edd66ccc11250795bc))
+
 # [5.1.0](https://github.com/xeno-js/xeno-js/compare/v5.0.2...v5.1.0) (2026-11-24)
 
 ### Features
