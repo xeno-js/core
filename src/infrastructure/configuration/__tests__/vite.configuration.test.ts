@@ -58,4 +58,13 @@ describe('ViteConfigurationService', () => {
       '[Configuration Error]: Missing required environment variable "EMPTY".',
     )
   })
+
+  it('should return default values for undefined keys', () => {
+    const service = new ViteConfigurationService({})
+
+    expect(service.get('UNDEFINED')).toBeUndefined()
+    expect(service.get('UNDEFINED', 'fallback')).toBe('fallback')
+    expect(service.getNumber('UNDEFINED', 42)).toBe(42)
+    expect(service.getBoolean('UNDEFINED', true)).toBe(true)
+  })
 })
