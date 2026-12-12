@@ -1,252 +1,91 @@
-## [5.1.1](https://github.com/xeno-js/xeno-js/compare/v5.1.0...v5.1.1) (2026-11-29)
-
-### Bug Fixes
-
-- resolved casting undefined to string
-  ([7085036](https://github.com/xeno-js/xeno-js/commit/708503695ad8c244de6b58edd66ccc11250795bc))
-
-# [5.1.0](https://github.com/xeno-js/xeno-js/compare/v5.0.2...v5.1.0) (2026-11-24)
-
-### Features
-
-- fix log error and adding enrichment identity pipeline
-  ([ec4cc6b](https://github.com/xeno-js/xeno-js/commit/ec4cc6bf2b1972b4435963b6ae1a48dc4969eb2d))
-
-## [5.0.2](https://github.com/xeno-js/xeno-js/compare/v5.0.1...v5.0.2) (2026-11-18)
-
-### Bug Fixes
-
-- update shared package
-  ([aed1430](https://github.com/xeno-js/xeno-js/commit/aed1430cbed97aa9ce9a3204f62b448b014cbfac))
-
-## [5.0.1](https://github.com/xeno-js/xeno-js/compare/v5.0.0...v5.0.1) (2026-11-18)
-
-### Bug Fixes
-
-- update shared packageand resolved unknown validation err
-  ([cf538c1](https://github.com/xeno-js/xeno-js/commit/cf538c1bcf4571c72c556734189fdfb0ca0adc08))
-
-# [5.0.0](https://github.com/xeno-js/xeno-js/compare/v4.2.2...v5.0.0) (2026-11-17)
-
-## [4.2.2](https://github.com/xeno-js/xeno-js/compare/v4.2.1...v4.2.2) (2026-11-14)
-
-## [4.2.1](https://github.com/xeno-js/xeno-js/compare/v4.2.0...v4.2.1) (2026-11-14)
-
-# [4.2.0](https://github.com/xeno-js/xeno-js/compare/v4.1.4...v4.2.0) (2026-11-14)
-
-### Features
-
-- add handling global superadmin
-  ([b30117c](https://github.com/xeno-js/xeno-js/commit/b30117cfe69f736b601a393d0a39f31b488817b2))
-
-## [4.1.4](https://github.com/xeno-js/xeno-js/compare/v4.1.3...v4.1.4) (2026-11-14)
-
-### Bug Fixes
-
-- resolved sanitize format indicator
-  ([e6d5651](https://github.com/xeno-js/xeno-js/commit/e6d56519fdea764bb6f782097ce07c01536e61eb))
-
-## [4.1.3](https://github.com/xeno-js/xeno-js/compare/v4.1.2...v4.1.3) (2026-11-13)
-
-### Bug Fixes
-
-- **logger:** resolved stringify context
-  ([b519d34](https://github.com/xeno-js/xeno-js/commit/b519d34c0d310384e63a4c8f76c6d4cf6701b26d))
-
-## [4.1.2](https://github.com/xeno-js/xeno-js/compare/v4.1.1...v4.1.2) (2026-11-13)
-
-### Bug Fixes
-
-- **logger:** adapt context to json stringify
-  ([fc71df5](https://github.com/xeno-js/xeno-js/commit/fc71df530cf7f6aea76399e9abc10e81117edb2b))
-
-## [4.1.1](https://github.com/xeno-js/xeno-js/compare/v4.1.0...v4.1.1) (2026-10-26)
-
-### Bug Fixes
-
-- **csrf:** update withcsrf route policy check logic
-  ([2befa1f](https://github.com/xeno-js/xeno-js/commit/2befa1f6322076c959fc1cbd5da8f90f16d6598e))
-
-# [4.1.0](https://github.com/xeno-js/xeno-js/compare/v4.0.0...v4.1.0) (2026-10-25)
-
-### Features
-
-- **core:** include headers in cors preflight defaults
-  ([96d7e94](https://github.com/xeno-js/xeno-js/commit/96d7e94c081525900d6101bd7993837830e9fa8b))
-
-# [4.0.0](https://github.com/xeno-js/xeno-js/compare/v3.0.5...v4.0.0) (2026-10-24)
-
-## [3.0.5](https://github.com/xeno-js/xeno-js/compare/v3.0.4...v3.0.5) (2026-10-09)
-
-### Bug Fixes
-
-- **builder:** reset container after build failed
-  ([117c6ea](https://github.com/xeno-js/xeno-js/commit/117c6eae8916cf695d042e9c1cd1ceb55fcee6fb))
-
-## [3.0.4](https://github.com/xeno-js/xeno-js/compare/v3.0.3...v3.0.4) (2026-10-09)
-
-### Bug Fixes
-
-- **builder:** now you can retry build if is failed
-  ([eb551a0](https://github.com/xeno-js/xeno-js/commit/eb551a0c7f3885e19e6e66f6ed9db48426976800))
-
-## [3.0.3](https://github.com/xeno-js/xeno-js/compare/v3.0.2...v3.0.3) (2026-10-09)
-
-### Bug Fixes
-
-- **builder:** resolved build concurrency
-  ([6509286](https://github.com/xeno-js/xeno-js/commit/650928654f428996627e9a3b09190fa368c33d6b))
-
-## [3.0.2](https://github.com/xeno-js/xeno-js/compare/v3.0.1...v3.0.2) (2026-10-08)
-
-### Bug Fixes
-
-- passing non optional config to add db
-  ([febadf4](https://github.com/xeno-js/xeno-js/commit/febadf450ce12a09a8e486ee0bde388701198963))
-
-## [3.0.1](https://github.com/xeno-js/xeno-js/compare/v3.0.0...v3.0.1) (2026-10-08)
-
-# [3.0.0](https://github.com/xeno-js/xeno-js/compare/v2.0.2...v3.0.0) (2026-10-08)
+## [5.1.2](https://github.com/xeno-js/xeno-js/compare/v1.1.1...v5.1.2) (2026-12-12)
 
 - refactor(db)!: accept generic database clients
   ([78e625f](https://github.com/xeno-js/xeno-js/commit/78e625f3e686fd13958bb00c92a87969b37f8275))
-
-### BREAKING CHANGES
-
-- use generic transactional clients
-
-## [2.0.2](https://github.com/xeno-js/xeno-js/compare/v2.0.1...v2.0.2) (2026-10-08)
-
-## [2.0.1](https://github.com/xeno-js/xeno-js/compare/v2.0.0...v2.0.1) (2026-10-07)
-
-### Bug Fixes
-
-- update export package
-  ([96d6def](https://github.com/xeno-js/xeno-js/commit/96d6def0155ad8131b3122c4e86c845e4813c815))
-
-# [2.0.0](https://github.com/xeno-js/xeno-js/compare/v1.2.13...v2.0.0) (2026-10-07)
-
-## [1.2.13](https://github.com/xeno-js/xeno-js/compare/v1.2.12...v1.2.13) (2026-10-05)
-
-## [1.2.12](https://github.com/xeno-js/xeno-js/compare/v1.2.11...v1.2.12) (2026-10-03)
-
-### Bug Fixes
-
-- **repositories:** change datasource and mapper visibility
-  ([fa2d3e8](https://github.com/xeno-js/xeno-js/commit/fa2d3e847cda68b39a46c65eb4a3b668753c3f7f))
-
-## [1.2.11](https://github.com/xeno-js/xeno-js/compare/v1.2.10...v1.2.11) (2026-10-03)
-
-### Bug Fixes
-
-- **auth:** enforce fail-first strategy for explicit tokens in gatekeeper
-  ([72c76dc](https://github.com/xeno-js/xeno-js/commit/72c76dc28d441b1bcefcc996abd5beb14462b780))
-
-## [1.2.10](https://github.com/xeno-js/xeno-js/compare/v1.2.9...v1.2.10) (2026-10-02)
-
-### Bug Fixes
-
-- **basehandler:** passing signal to execute async from handle
-  ([7f3c99b](https://github.com/xeno-js/xeno-js/commit/7f3c99b546e3a87a4035daffac653ae6cd218144))
-- **basehandler:** passing signal to execute async from handle
-  ([c17b5a5](https://github.com/xeno-js/xeno-js/commit/c17b5a5dd85b1d660fa8df9a025519b41271dff5))
-
-## [1.2.9](https://github.com/xeno-js/xeno-js/compare/v1.2.8...v1.2.9) (2026-10-02)
-
-## [1.2.8](https://github.com/xeno-js/xeno-js/compare/v1.2.7...v1.2.8) (2026-10-02)
-
-### Features
-
-- **performance-pipeline:** adding opts threshold ms for specific intent
-  ([2144e23](https://github.com/xeno-js/xeno-js/commit/2144e23e6f7143ae4ca1ea371646cc8e979572be))
-
-## [1.2.7](https://github.com/xeno-js/xeno-js/compare/v1.2.6...v1.2.7) (2026-10-01)
-
-### Bug Fixes
-
-- **http-adapter:** now passing the response to base
-  ([01eba3b](https://github.com/xeno-js/xeno-js/commit/01eba3b85d44b9b19796af039f2e874d73218deb))
-
-## [1.2.6](https://github.com/xeno-js/xeno-js/compare/v1.2.5...v1.2.6) (2026-10-01)
 
 ### Bug Fixes
 
 - **adapter-http:** managed headers for response
   ([8508595](https://github.com/xeno-js/xeno-js/commit/850859554a7eb216a473b152a8c29b33f42b7fc2))
-
-## [1.2.5](https://github.com/xeno-js/xeno-js/compare/v1.2.4...v1.2.5) (2026-10-01)
-
-### Bug Fixes
-
-- **supabasessr:** update client server initialized
-  ([af4163b](https://github.com/xeno-js/xeno-js/commit/af4163bfa0aa65eb5d8a6b1b719144aab1270a00))
-
-## [1.2.4](https://github.com/xeno-js/xeno-js/compare/v1.2.3...v1.2.4) (2026-10-01)
-
-### Bug Fixes
-
-- **cookiehandler:** update getall setall with arrow function
-  ([8d366f8](https://github.com/xeno-js/xeno-js/commit/8d366f8c7a2452cc491a5b82a310d81f3bd7621f))
-
-## [1.2.3](https://github.com/xeno-js/xeno-js/compare/v1.2.2...v1.2.3) (2026-10-01)
-
-### Bug Fixes
-
+- **auth:** enforce fail-first strategy for explicit tokens in gatekeeper
+  ([72c76dc](https://github.com/xeno-js/xeno-js/commit/72c76dc28d441b1bcefcc996abd5beb14462b780))
+- **basehandler:** passing signal to execute async from handle
+  ([7f3c99b](https://github.com/xeno-js/xeno-js/commit/7f3c99b546e3a87a4035daffac653ae6cd218144))
+- **basehandler:** passing signal to execute async from handle
+  ([c17b5a5](https://github.com/xeno-js/xeno-js/commit/c17b5a5dd85b1d660fa8df9a025519b41271dff5))
+- **builder:** now you can retry build if is failed
+  ([eb551a0](https://github.com/xeno-js/xeno-js/commit/eb551a0c7f3885e19e6e66f6ed9db48426976800))
+- **builder:** reset container after build failed
+  ([117c6ea](https://github.com/xeno-js/xeno-js/commit/117c6eae8916cf695d042e9c1cd1ceb55fcee6fb))
+- **builder:** resolved build concurrency
+  ([6509286](https://github.com/xeno-js/xeno-js/commit/650928654f428996627e9a3b09190fa368c33d6b))
 - **cookie-handler:** resolve bug di - now di resolves network context
   ([cd7fa04](https://github.com/xeno-js/xeno-js/commit/cd7fa045183163b7db365e62cc4dd0e8e944d52b))
-
-## [1.2.2](https://github.com/xeno-js/xeno-js/compare/v1.2.1...v1.2.2) (2026-10-01)
-
-### Bug Fixes
-
-- removed spread operator to mantain getter-setter
-  ([b83949e](https://github.com/xeno-js/xeno-js/commit/b83949e15e5398948793a04b59a5015cfcc0a41f))
-
-## [1.2.1](https://github.com/xeno-js/xeno-js/compare/v1.2.0...v1.2.1) (2026-10-01)
-
-### Bug Fixes
-
+- **cookiehandler:** update getall setall with arrow function
+  ([8d366f8](https://github.com/xeno-js/xeno-js/commit/8d366f8c7a2452cc491a5b82a310d81f3bd7621f))
+- **core:** resolve identity enrichment strategy
+  ([8d1b069](https://github.com/xeno-js/xeno-js/commit/8d1b0690b93b7e40c762731c2182064677606a71))
+- **csrf:** update withcsrf route policy check logic
+  ([2befa1f](https://github.com/xeno-js/xeno-js/commit/2befa1f6322076c959fc1cbd5da8f90f16d6598e))
 - fixing creation url in base adapter
   ([791deea](https://github.com/xeno-js/xeno-js/commit/791deea70e09e830823d6324f47717219f320063))
+- **http-adapter:** now passing the response to base
+  ([01eba3b](https://github.com/xeno-js/xeno-js/commit/01eba3b85d44b9b19796af039f2e874d73218deb))
+- **logger:** adapt context to json stringify
+  ([fc71df5](https://github.com/xeno-js/xeno-js/commit/fc71df530cf7f6aea76399e9abc10e81117edb2b))
+- **logger:** resolved stringify context
+  ([b519d34](https://github.com/xeno-js/xeno-js/commit/b519d34c0d310384e63a4c8f76c6d4cf6701b26d))
+- passing non optional config to add db
+  ([febadf4](https://github.com/xeno-js/xeno-js/commit/febadf450ce12a09a8e486ee0bde388701198963))
+- removed spread operator to mantain getter-setter
+  ([b83949e](https://github.com/xeno-js/xeno-js/commit/b83949e15e5398948793a04b59a5015cfcc0a41f))
+- **repositories:** change datasource and mapper visibility
+  ([fa2d3e8](https://github.com/xeno-js/xeno-js/commit/fa2d3e847cda68b39a46c65eb4a3b668753c3f7f))
+- resolved casting undefined to string
+  ([7085036](https://github.com/xeno-js/xeno-js/commit/708503695ad8c244de6b58edd66ccc11250795bc))
+- resolved sanitize format indicator
+  ([e6d5651](https://github.com/xeno-js/xeno-js/commit/e6d56519fdea764bb6f782097ce07c01536e61eb))
+- **supabasessr:** update client server initialized
+  ([af4163b](https://github.com/xeno-js/xeno-js/commit/af4163bfa0aa65eb5d8a6b1b719144aab1270a00))
+- update export package
+  ([96d6def](https://github.com/xeno-js/xeno-js/commit/96d6def0155ad8131b3122c4e86c845e4813c815))
+- update shared package
+  ([aed1430](https://github.com/xeno-js/xeno-js/commit/aed1430cbed97aa9ce9a3204f62b448b014cbfac))
+- update shared packageand resolved unknown validation err
+  ([cf538c1](https://github.com/xeno-js/xeno-js/commit/cf538c1bcf4571c72c556734189fdfb0ca0adc08))
 
-# [1.2.0](https://github.com/xeno-js/xeno-js/compare/v0.1.13...v1.2.0) (2026-10-01)
+### Features
+
+- add handling global superadmin
+  ([b30117c](https://github.com/xeno-js/xeno-js/commit/b30117cfe69f736b601a393d0a39f31b488817b2))
+- adding http adapter for native fastify vercel
+  ([bd04fc9](https://github.com/xeno-js/xeno-js/commit/bd04fc9a6c1703932ea9633d576f07632667365c))
+- **core:** include headers in cors preflight defaults
+  ([96d7e94](https://github.com/xeno-js/xeno-js/commit/96d7e94c081525900d6101bd7993837830e9fa8b))
+- fix log error and adding enrichment identity pipeline
+  ([ec4cc6b](https://github.com/xeno-js/xeno-js/commit/ec4cc6bf2b1972b4435963b6ae1a48dc4969eb2d))
+- **performance-pipeline:** adding opts threshold ms for specific intent
+  ([2144e23](https://github.com/xeno-js/xeno-js/commit/2144e23e6f7143ae4ca1ea371646cc8e979572be))
+
+### BREAKING CHANGES
+
+- use generic transactional clients
+
+## [1.1.1](https://github.com/xeno-js/xeno-js/compare/v1.1.0...v1.1.1) (2026-09-30)
 
 ### Bug Fixes
 
 - resolved bug introduced with v1.1.0
   ([d71d1d0](https://github.com/xeno-js/xeno-js/commit/d71d1d0aeee54bdfad7a248b8fc4b9622321c406))
 
+# [1.1.0](https://github.com/xeno-js/xeno-js/compare/v1.0.0...v1.1.0) (2026-09-30)
+
 ### Features
 
 - adding cookie handler service
   ([96dba64](https://github.com/xeno-js/xeno-js/commit/96dba643b91b993f2651c4aaf3e2f0d956fb4682))
-- adding http adapter for native fastify vercel
-  ([bd04fc9](https://github.com/xeno-js/xeno-js/commit/bd04fc9a6c1703932ea9633d576f07632667365c))
 
-## [0.1.13](https://github.com/xeno-js/xeno-js/compare/v0.1.12...v0.1.13) (2026-09-27)
-
-### Bug Fixes
-
-- **rate-limiter:** remove critical details on error response
-  ([f4845d8](https://github.com/xeno-js/xeno-js/commit/f4845d8709ea83f24e0bbb2e696967255584870e))
-
-## [0.1.12](https://github.com/xeno-js/xeno-js/compare/v0.1.10...v0.1.12) (2026-09-26)
-
-### Bug Fixes
-
-- **builder:** building container once
-  ([e4cabb9](https://github.com/xeno-js/xeno-js/commit/e4cabb9539a88406d06ce471d48924b759208b91))
-- **pipeline:** command-query pipeline instantiated with spread operator
-  ([fe2edbb](https://github.com/xeno-js/xeno-js/commit/fe2edbbc3d97eb89d6a7b8d92eb75863d388271a))
-- **resilience:** removed retry for 409
-  ([d162ebc](https://github.com/xeno-js/xeno-js/commit/d162ebcbd775d3739be8cbf6127261b6939c57fe))
-
-### Features
-
-- **container:** refactor service container and registry infrastructure
-  ([5b34153](https://github.com/xeno-js/xeno-js/commit/5b3415398622687d902fe9291c8bb76b7a7547e7))
-
-## [0.1.10](https://github.com/xeno-js/xeno-js/compare/b477e3497a9e7f1232ccf5d68148e0ddfd80c96d...v0.1.10) (2026-09-25)
+# [1.0.0](https://github.com/xeno-js/xeno-js/compare/b477e3497a9e7f1232ccf5d68148e0ddfd80c96d...v1.0.0) (2026-09-30)
 
 ### Bug Fixes
 
@@ -254,6 +93,8 @@
   ([1941d2d](https://github.com/xeno-js/xeno-js/commit/1941d2de42e8561ea5ea1737186e95c9733a96a6))
 - **authz:** fixed the authz strategy for tenant and user id
   ([0a5e3f4](https://github.com/xeno-js/xeno-js/commit/0a5e3f4a2281b8e73f61dd8cd1bebb4a7f222387))
+- **builder:** building container once
+  ([e4cabb9](https://github.com/xeno-js/xeno-js/commit/e4cabb9539a88406d06ce471d48924b759208b91))
 - **cqrs:** defer handler resolution inside next delegate in mediator
   ([e4012ba](https://github.com/xeno-js/xeno-js/commit/e4012badb7d3835cb982310fdaa39408246b447a))
 - **csrf:** fixing csrf matching
@@ -282,6 +123,12 @@
   ([5de9d18](https://github.com/xeno-js/xeno-js/commit/5de9d181849d6ece766c094f8d56e00673b02446))
 - **pino:** risolto bug per pino logger
   ([ee37957](https://github.com/xeno-js/xeno-js/commit/ee37957492836de5fda72494ab881b0064483fa5))
+- **pipeline:** command-query pipeline instantiated with spread operator
+  ([fe2edbb](https://github.com/xeno-js/xeno-js/commit/fe2edbbc3d97eb89d6a7b8d92eb75863d388271a))
+- **rate-limiter:** remove critical details on error response
+  ([f4845d8](https://github.com/xeno-js/xeno-js/commit/f4845d8709ea83f24e0bbb2e696967255584870e))
+- **resilience:** removed retry for 409
+  ([d162ebc](https://github.com/xeno-js/xeno-js/commit/d162ebcbd775d3739be8cbf6127261b6939c57fe))
 - resolve registration not found for crypto srv
   ([19c3a90](https://github.com/xeno-js/xeno-js/commit/19c3a90a1c45782a2ef23cec2eda5905417caa1d))
 - rimosso il cast per i config in appbuilder
@@ -365,6 +212,8 @@
   ([53a041f](https://github.com/xeno-js/xeno-js/commit/53a041f64011e0d7f8b09b245163b9b099b9d375))
 - **config:** add configuration service
   ([ccfab0f](https://github.com/xeno-js/xeno-js/commit/ccfab0fb79b4bcd9753862769c73723d6076b704))
+- **container:** refactor service container and registry infrastructure
+  ([5b34153](https://github.com/xeno-js/xeno-js/commit/5b3415398622687d902fe9291c8bb76b7a7547e7))
 - **cqrs:** support public requests in auth strategies
   ([e162869](https://github.com/xeno-js/xeno-js/commit/e16286924bf26879a07e12fa361f33d6ac9a31ed))
 - **domain:** add contracts interfaces for all layers
