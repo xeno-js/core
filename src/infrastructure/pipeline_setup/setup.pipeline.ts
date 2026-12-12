@@ -30,7 +30,7 @@ export class PipelineSetupContext<
     []
   private _authzOpts: Optional<AuthorizationOptions<TRegistry>> = undefined
   private _idempotencyOpts: Optional<IdempotencyOptions> = undefined
-  private _identityEnrichmentOpts: Optional<IdentityEnrichmentOptions> = undefined
+  private _identityEnrichmentOpts: Optional<IdentityEnrichmentOptions<TRegistry>> = undefined
 
   public set idempotencyOpts(opts: IdempotencyOptions) {
     this._idempotencyOpts = opts
@@ -41,11 +41,11 @@ export class PipelineSetupContext<
     return this._idempotencyOpts
   }
 
-  public set identityEnrichmentOpts(opts: IdentityEnrichmentOptions) {
+  public set identityEnrichmentOpts(opts: IdentityEnrichmentOptions<TRegistry>) {
     this._identityEnrichmentOpts = opts
   }
 
-  public get identityEnrichmentOpts(): Optional<IdentityEnrichmentOptions> {
+  public get identityEnrichmentOpts(): Optional<IdentityEnrichmentOptions<TRegistry>> {
     if (Guards.isDefined(this._identityEnrichmentOpts))
       return Object.freeze(this._identityEnrichmentOpts)
     return this._identityEnrichmentOpts

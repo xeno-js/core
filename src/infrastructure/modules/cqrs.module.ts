@@ -1,4 +1,11 @@
-import type { ICommand, IQuery } from '@xeno-js/shared'
+import type {
+  ICommand,
+  Identity,
+  IQuery,
+  IServiceScope,
+  IStrategy,
+  Optional,
+} from '@xeno-js/shared'
 import type {
   IAppBuilder,
   IModule,
@@ -82,8 +89,9 @@ export class CqrsModule<TRegistry extends XenoRegistry = XenoRegistry> implement
         RequestContext,
         TRegistry
       >
-      const strategy =
-        context.identityEnrichmentOpts.strategy ?? new NoopIdentityEnrichmentStrategy()
+      const strategyOpts = context.identityEnrichmentOpts.strategy
+
+      const strategy = this._resolveIdentityEnrichmentStrategy(container, strategyOpts)
       context.addCommon(new IdentityEnrichmentPipeline(requestContext, strategy), 20)
     }
 
@@ -135,5 +143,28 @@ export class CqrsModule<TRegistry extends XenoRegistry = XenoRegistry> implement
       TOKENS.QUERY_PIPELINES_BEHAVIOR,
       () => new CompositePipeline<IQuery<unknown>, unknown>(sortedQueryBehaviors),
     )
+  }
+
+  private _resolveIdentityEnrichmentStrategy(
+    container: IServiceContainer<TRegistry>,
+    strategyOpts:
+      | Optional<IStrategy<Identity, void>>
+      | ((container: IServiceScope<TRegistry>) => IStrategy<Identity>),
+  ): IStrategy<Identity> {
+    if (typeof strategyOpts !== 'function') {
+      return strategyOpts ?? new NoopIdentityEnrichmentStrategy()
+    }
+
+    const serviceScopeAccessor = container.resolve(
+      TOKENS.SERVICE_SCOPE_ACCESSOR,
+    ) as IServiceScopeAccessor<TRegistry>
+
+    const scope = serviceScopeAccessor.getScope()
+    if (!Guards.isDefined(scope)) {
+      throw new Error(
+        'Active service scope is required to resolve an identity enrichment strategy factory.',
+      )
+    }
+    return strategyOpts(scope)
   }
 }

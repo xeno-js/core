@@ -28,7 +28,9 @@ export class IdentityEnrichmentPipeline implements IPipelineBehavior<IRequest<un
     next: Delegate<unknown>,
   ): Promise<ResultType<unknown>> {
     const identity: Identity = this._requestContext.getIdentity() ?? {}
-    await this._strategy.execute(identity)
+    const result = await this._strategy.execute(identity)
+    if (!result.isOk()) return result
+
     return next()
   }
 }
