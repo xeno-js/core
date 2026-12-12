@@ -1,3 +1,10 @@
+## [5.1.3](https://github.com/xeno-js/xeno-js/compare/v5.1.2...v5.1.3) (2026-12-12)
+
+### Bug Fixes
+
+- **identity-enrichment:** resolved active scope required
+  ([dfd632f](https://github.com/xeno-js/xeno-js/commit/dfd632fe5dd29321c14c164cbbbfd8bf3032c524))
+
 ## [5.1.2](https://github.com/xeno-js/xeno-js/compare/v1.1.1...v5.1.2) (2026-12-12)
 
 - refactor(db)!: accept generic database clients
