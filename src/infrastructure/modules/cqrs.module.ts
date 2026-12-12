@@ -159,12 +159,16 @@ export class CqrsModule<TRegistry extends XenoRegistry = XenoRegistry> implement
       TOKENS.SERVICE_SCOPE_ACCESSOR,
     ) as IServiceScopeAccessor<TRegistry>
 
-    const scope = serviceScopeAccessor.getScope()
-    if (!Guards.isDefined(scope)) {
-      throw new Error(
-        'Active service scope is required to resolve an identity enrichment strategy factory.',
-      )
+    return {
+      execute: (identity) => {
+        const scope = serviceScopeAccessor.getScope()
+        if (!Guards.isDefined(scope)) {
+          throw new Error(
+            'Active service scope is required to resolve an identity enrichment strategy factory.',
+          )
+        }
+        return strategyOpts(scope).execute(identity)
+      },
     }
-    return strategyOpts(scope)
   }
 }
