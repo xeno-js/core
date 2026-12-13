@@ -57,14 +57,6 @@ export const AuthUtils = Object.freeze({
         const intentLower = intent.toLowerCase()
         registryInstance.addPolicy(intentLower, policy)
 
-        if (!Guards.isNullOrEmpty(policy.roles)) {
-          Policies.add('roles')
-        }
-
-        if (!Guards.isNullOrEmpty(policy.permissions)) {
-          Policies.add('permissions')
-        }
-
         if (!Guards.isNullOrEmpty(policy.userId)) {
           Policies.add('userId')
         }
@@ -72,14 +64,14 @@ export const AuthUtils = Object.freeze({
         if (!Guards.isNullOrEmpty(policy.tenantId)) {
           Policies.add('tenantId')
         }
-      }
 
-      if (Policies.has('roles')) {
-        strategies.push(new RoleAuthorizationStrategy(registryInstance, ctxAccessor))
-      }
+        if (!Guards.isNullOrEmpty(policy.roles)) {
+          Policies.add('roles')
+        }
 
-      if (Policies.has('permissions')) {
-        strategies.push(new PermissionAuthorizationStrategy(registryInstance, ctxAccessor))
+        if (!Guards.isNullOrEmpty(policy.permissions)) {
+          Policies.add('permissions')
+        }
       }
 
       if (Policies.has('userId')) {
@@ -88,6 +80,14 @@ export const AuthUtils = Object.freeze({
 
       if (Policies.has('tenantId')) {
         strategies.push(new TenantAuthorizationStrategy(registryInstance, ctxAccessor))
+      }
+
+      if (Policies.has('roles')) {
+        strategies.push(new RoleAuthorizationStrategy(registryInstance, ctxAccessor))
+      }
+
+      if (Policies.has('permissions')) {
+        strategies.push(new PermissionAuthorizationStrategy(registryInstance, ctxAccessor))
       }
     }
 
