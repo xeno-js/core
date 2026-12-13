@@ -1,3 +1,10 @@
+## [5.1.4](https://github.com/xeno-js/xeno-js/compare/v5.1.3...v5.1.4) (2026-12-13)
+
+### Bug Fixes
+
+- **authz:** fix the correct policies sequence
+  ([4113469](https://github.com/xeno-js/xeno-js/commit/41134698a83728041d3619a321ebe523768bb3d3))
+
 ## [5.1.3](https://github.com/xeno-js/xeno-js/compare/v5.1.2...v5.1.3) (2026-12-12)
 
 ### Bug Fixes
